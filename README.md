@@ -1,5 +1,8 @@
 # PCL2 隐藏主题解锁
 
+[![build](https://github.com/Change-phon/PCL2-Theme-Unlocker/actions/workflows/build.yml/badge.svg)](https://github.com/Change-phon/PCL2-Theme-Unlocker/actions/workflows/build.yml)
+[![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE)
+
 一键解锁 **PCL2（Plain Craft Launcher 2）** 的隐藏主题，改完即用，无需重装、无需注入、不碰 PCL 主程序。
 
 > 本工具是 [zero-delimiter/PCLThemeUnlocker](https://github.com/zero-delimiter/PCLThemeUnlocker) 的重实现：
