@@ -31,6 +31,29 @@
 请完全退出 PCL2 再重新打开，然后到「设置 → 个性化 → 主题」查看。
 ```
 
+## 不想下载 exe？直接跑源码
+
+全部代码在你自己的电脑上编译，不下载任何预编译二进制。
+
+**一行命令**（PowerShell 里粘贴即可，自动 clone → 编译 → 运行）：
+
+```powershell
+irm https://raw.githubusercontent.com/Change-phon/PCL2-Theme-Unlocker/main/quickstart.ps1 | iex
+```
+
+**或者手动三步**：
+
+```powershell
+git clone --depth 1 https://github.com/Change-phon/PCL2-Theme-Unlocker.git
+cd PCL2-Theme-Unlocker
+powershell -ExecutionPolicy Bypass -File .\build.ps1
+.\dist\PCLThemeUnlocker.exe
+```
+
+编译只用 Windows 自带的 .NET Framework 编译器
+（`%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe`），**不需要装 Visual Studio 或任何 SDK**。
+没装 git 也没关系，`quickstart.ps1` 会自动改用 zip 下载源码。
+
 ## 命令行选项
 
 | 参数 | 说明 |
