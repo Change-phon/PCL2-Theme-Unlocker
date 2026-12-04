@@ -41,6 +41,15 @@
 irm https://raw.githubusercontent.com/Change-phon/PCL2-Theme-Unlocker/main/quickstart.ps1 | iex
 ```
 
+raw.githubusercontent.com 在大陆经常被墙，拉不动就换 jsDelivr 镜像：
+
+```powershell
+irm https://cdn.jsdelivr.net/gh/Change-phon/PCL2-Theme-Unlocker@main/quickstart.ps1 | iex
+```
+
+脚本内部对 `git clone` 也做了镜像回退（github.com → ghproxy.net → gitclone.com → zip），
+全部失败才会报错，不会卡在半路。
+
 **或者手动三步**：
 
 ```powershell
