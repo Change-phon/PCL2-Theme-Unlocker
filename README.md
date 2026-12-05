@@ -4,6 +4,16 @@ PCL2 的隐藏主题默认锁着。这个小工具改一下注册表，把主题
 
 思路来自 [zero-delimiter/PCLThemeUnlocker](https://github.com/zero-delimiter/PCLThemeUnlocker)。原版只有 C++ 源码，这里是 C# 重写，并直接提供编译好的 exe。
 
+## 截图
+
+解锁后的 PCL2 主题页：
+
+![PCL2 主题页](docs/theme.png)
+
+工具运行输出（识别码和密钥已打码；如果当前已经解锁，会提示无需重复操作）：
+
+![工具输出](docs/run.png)
+
 ## 用法
 
 1. 下载 [`dist/PCLThemeUnlocker.exe`](dist/PCLThemeUnlocker.exe)，或去 [Releases](https://github.com/Change-phon/PCL2-Theme-Unlocker/releases) 下
