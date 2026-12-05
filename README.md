@@ -78,4 +78,6 @@ HKCU\Software\PCL\UiLauncherThemeHide2
 
 ![工具输出](docs/run.png)
 
-[Unlicense](LICENSE)
+## 许可
+
+本项目源码公开，按 [PolyForm Noncommercial 1.0.0](LICENSE) 授权，仅允许非商业使用。商业使用需另行获得授权。

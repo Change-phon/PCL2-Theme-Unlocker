@@ -2,7 +2,7 @@
 // 将 HKCU\Software\PCL\UiLauncherThemeHide2 写成本机专属的加密串，
 // 其明文为已解锁主题序号列表（默认 0|1|2|...|14）。
 //
-// Unlicense (public domain). 算法来源：zero-delimiter/PCLThemeUnlocker。
+// PolyForm Noncommercial 1.0.0. 算法来源：zero-delimiter/PCLThemeUnlocker。
 
 using System;
 using System.Globalization;
