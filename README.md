@@ -72,6 +72,9 @@ HKCU\Software\PCL\UiLauncherThemeHide2
 
 隐藏主题属于 PCL2 的彩蛋/赞助内容，建议支持原作者龙腾猫跃。
 
+[![动态](https://img.shields.io/badge/动态-BiliBili-00A4DB?style=flat&labelColor=444444&logoSize=auto)](https://space.bilibili.com/11343203/dynamic)
+[![赞助](https://img.shields.io/badge/赞助-爱发电-946ce6?style=flat&labelColor=444444&logoSize=auto)](https://meloong.com/afd/a/LTCat)
+
 ## 界面截图
 
 ![PCL2 主题页](docs/theme.png)
